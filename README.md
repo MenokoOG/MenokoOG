@@ -80,9 +80,21 @@ These are the rules behind LINKFALL.
 ---
 
 ## Stack
-**Agentic:** Claude · multi-agent design · human-in-the-loop controls · MCP · agent evaluation and prompt-injection testing · local models
+Agentic systems that run on your hardware or your cloud.
 
-**Build:** Python · TypeScript · Node.js · FastAPI · NestJS · Next.js · React · Docker
+| Layer | What we use |
+|---|---|
+| Languages | TypeScript, JavaScript, Python, SQL |
+| AI and agents | Claude, Claude Agent SDK, LLM APIs, multi-agent systems, RAG, Model Context Protocol (MCP) |
+| AI engineering | Prompt and context engineering, evaluation, QLoRA fine-tuning, PyTorch |
+| Local models | llama.cpp (llama-server), Ollama, LM Studio when a client wants it |
+| Back end | Python, FastAPI, Node.js, NestJS, Express, REST, event-driven services, ETL |
+| Front end | React, Next.js, Vite, Tailwind CSS |
+| Data | PostgreSQL, pgvector, MongoDB, MySQL, Redis, Firebase |
+| Cloud and hosting | AWS, Google Cloud, Azure, Netlify, Render |
+| Operations | Docker (CPU-only), OpenTelemetry, GitHub |
+| Coding tools | Claude Code, Codex, Cursor, Antigravity, Gemini, VS Code, Windows and WSL Ubuntu |
+
 
 Guided by **LAHA: Love All Humans Always.**
 
