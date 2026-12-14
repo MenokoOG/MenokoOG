@@ -33,20 +33,7 @@ Each failure has a runnable `broken.py`, a repaired `fixed.py` and a written les
 
 → [Read the series](https://menokoog.github.io/agent-autopsy/) · [Code](https://github.com/MenokoOG/agent-autopsy)
 
-### agent-lab: ten agent builds and a framework
-My build of a 10-module agent builder course I wrote for myself from Sam Bhagwat's *Principles of Building AI Agents* and *Patterns for Building AI Agents*. It covers tools, memory, MCP, workflows, RAG, evals and guards. The capstone, `agentkit/`, merges all ten into one framework with a support desk example. Tests use a fake model, so they need no API key.
 
-→ [Code](https://github.com/MenokoOG/agent-lab)
-
-### Asymptote: complexity analysis for agents
-Static Big-O estimator for Python. It reports time and space per function with confidence, evidence and the unknowns it can't decide. Runs as a CLI, an agent tool or an MCP server. The core needs only the Python standard library. v0.1, MIT.
-
-→ [Code](https://github.com/MenokoOG/asymptote)
-
-### Blue Cottage Mini: prototype
-A mobile-first Next.js tour of the 24 ITF Taekwon-Do patterns. A Master Instructor agent leads 6 belt agents and 24 pattern agents. Each agent is a scope of sourced facts plus a persona. Routing is deterministic, and a coach answer takes one model call through OpenAI. MIT.
-
-→ [Code](https://github.com/MenokoOG/Blue-Cottage-Mini)
 
 ---
 
