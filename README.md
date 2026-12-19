@@ -55,11 +55,11 @@ A small byte-level language model for Python code, written in PyTorch. I'm build
 ## Products on the market
  
 ### GunKustom: CTO and co-founder (Oct 2024 to Jan 2026)
-I joined as Senior Lead Back-End Engineer and was promoted to CTO about six months in. I rebuilt the backend into microservices with an ETL pipeline, and I designed and implemented about 90% of it.
+I joined as a back-end engineer on an app that was broken. I won the senior engineers over with a working demo, changed the stack, and was promoted to CTO about six months in. Within a year we shipped the MVP and v1. I designed the app and wrote about 95% of the back end: microservices with an ETL and validation pipeline. I still hold equity, and I handed the CTO role on to focus on classHuman AI.
  
 → [gunkustom.com](https://gunkustom.com)
  
-### PowAlert: back-end developer (Jan to Mar 2025)
+### PowAlert: lead engineer (Jan to Mar 2025)
 A real-time snow-alert service. I led the design and built the backend server with event-driven notifications.
  
 → [powalert.com](https://powalert.com)
