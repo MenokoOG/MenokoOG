@@ -31,7 +31,7 @@ On a 6-thread laptop CPU, 15 model-crew turns on a warm stack took a median of 2
  
 → [Browser demo](https://menokoog.github.io/linkfall/) (scripted crew, no model calls) · [Code](https://github.com/MenokoOG/linkfall)
  
-### Agent Autopsy: 17 ways AI agents fail (archived)
+### Agent Autopsy: 24 ways AI agents fail (archived)
 Each failure has a runnable `broken.py`, a repaired `fixed.py` and a written lesson: runaway loops, silent tool failures, prompt injection, memory poisoning, a rubber-stamp verifier. MIT. Archived; the lessons stay up to read.
  
 → [Read the series](https://menokoog.github.io/agent-autopsy/) · [Code](https://github.com/MenokoOG/agent-autopsy)
