@@ -39,7 +39,7 @@ Merged so far: decision records, a draft Experiment 1 spec (not frozen), a seede
 → [Code](https://github.com/MenokoOG/TACO_loop)
 
 ### Agent Autopsy: 24 ways AI agents fail 
-Each failure has a runnable `broken.py`, a repaired `fixed.py` and a written lesson: runaway loops, silent tool failures, prompt injection, memory poisoning, a rubber-stamp verifier. MIT. Archived; the lessons stay up to read.
+Each failure has a runnable `broken.py`, a repaired `fixed.py` and a written lesson: runaway loops, silent tool failures, prompt injection, memory poisoning, a rubber-stamp verifier. MIT.
  
 → [Read the series](https://menokoog.github.io/agent-autopsy/) · [Code](https://github.com/MenokoOG/agent-autopsy)
  
