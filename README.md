@@ -31,6 +31,13 @@ On a 6-thread laptop CPU, 15 model-crew turns on a warm stack took a median of 2
  
 → [Browser demo](https://menokoog.github.io/linkfall/) (scripted crew, no model calls) · [Code](https://github.com/MenokoOG/linkfall)
  
+### TACO loop: research on agent decisions
+A research project on one question: how do we increase the rate of correct decisions by AI agents when they face unknowns? It's pre-alpha and has no results yet.
+
+Merged so far: decision records, a draft Experiment 1 spec (not frozen), a seeded scenario generator, a first version of the decision function, the experiment's controllers, and a metrics and tuning runner, with tests. Python 3.13+. Code is Apache-2.0, docs are CC BY 4.0.
+
+→ [Code](https://github.com/MenokoOG/TACO_loop)
+
 ### Agent Autopsy: 24 ways AI agents fail (archived)
 Each failure has a runnable `broken.py`, a repaired `fixed.py` and a written lesson: runaway loops, silent tool failures, prompt injection, memory poisoning, a rubber-stamp verifier. MIT. Archived; the lessons stay up to read.
  
