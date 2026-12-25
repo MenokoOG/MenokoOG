@@ -42,6 +42,11 @@ Merged so far: decision records, a draft Experiment 1 spec (not frozen), a seede
 Each failure has a runnable `broken.py`, a repaired `fixed.py` and a written lesson: runaway loops, silent tool failures, prompt injection, memory poisoning, a rubber-stamp verifier. MIT.
  
 → [Read the series](https://menokoog.github.io/agent-autopsy/) · [Code](https://github.com/MenokoOG/agent-autopsy)
+
+### Kylver: learn to read the Elder Futhark
+A free, open source web app that teaches people to read the Elder Futhark, the oldest runic alphabet. You carve each of the 24 runes by finger, mouse or keyboard, learn its sound and meaning, and read a real inscription. Each rune has a voice played by an AI from the lesson's cited notes, and a tutor answers from the app's own checked content with citations. A personal hobby project. Apache-2.0.
+
+→ [Live site](https://kylver-c5l5.onrender.com) · [Code](https://github.com/MenokoOG/kylver)
  
 ---
  
