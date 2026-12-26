@@ -113,6 +113,12 @@ Guided by **LAHA: Love All Humans Always.**
  
 ---
  
+## Education
+ 
+**B.S. in Artificial Intelligence, American Military University.** Returning January 2027, expected spring 2029, with the VA's Edith Nourse Rogers STEM Scholarship.
+ 
+---
+ 
 ## Contact
 - **Portfolio:** https://ljefferson-menoko-site.netlify.app
 - **LinkedIn:** https://www.linkedin.com/in/lawrence-jefferson-ii-46497075
