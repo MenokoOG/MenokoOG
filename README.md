@@ -14,6 +14,16 @@ I build agentic systems where agents propose, code checks every proposal, and a 
  
 ## Building now
  
+### T0mbSt0n3 T0wn
+A classHuman AI product in development. It's a checkup for AI agents and automations that failed, with a verdict a person signs: revive it, sell it or retire it. It isn't released, and you can't order a checkup yet. The demo is a walkthrough with made-up cases.
+ 
+→ [Demo](https://menokoog.github.io/t0mbst0n3-t0wn/) · [Demo code](https://github.com/MenokoOG/t0mbst0n3-t0wn) (the demo only; the product code isn't in this repo)
+ 
+### Ag3nt24 with HADES
+The tooling app T0mbSt0n3 T0wn calls. It's a new build, in development and not released. Agents propose. A human signs. The demo is a tour with made-up cases.
+ 
+→ [Demo](https://menokoog.github.io/t0mbst0n3-t0wn/ag3nt24/)
+ 
 ### PartProof
 classHuman AI's main product: a fitment data builder for powersports and off-road parts shops on Shopify. Supplier rows go in, keyed on the part number (MPN). Owner-approved year, make and model fitment comes out. Agents propose fitment, code checks it, and the shop owner approves before anything reaches the store. It builds on the ETL and validation pattern I designed at GunKustom. In early development.
  
