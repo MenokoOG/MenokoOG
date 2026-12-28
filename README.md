@@ -27,8 +27,6 @@ The tooling app T0mbSt0n3 T0wn calls. It's a new build, in development and not r
 ### NeuroTerp Index
 An evidence-graded reference tool for people in recovery. In development. It's the second classHuman AI product, after T0mbSt0n3 T0wn.
  
-### PartProof
-A classHuman AI product, on hold: a fitment data builder for powersports and off-road parts shops on Shopify. Supplier rows go in, keyed on brand plus part number (MPN). Owner-approved year, make and model fitment comes out. Agents propose fitment, code checks it, and the shop owner approves before anything reaches the store. It builds on the ETL and validation pattern I designed at GunKustom. It isn't live.
  
 ---
  
