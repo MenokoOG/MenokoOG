@@ -30,6 +30,15 @@ An evidence-graded reference tool for people in recovery. In development. It's t
  
 ---
  
+## Learn Python
+
+### Outpost 9: classHuman AI's Python onboarding course
+You learn Python by keeping a Mars base alive. You start with one print statement and finish with a live mission control and an AI agent that uses your tools. It has 51 lessons, eight tracks that each follow one Python Institute exam, and an AI agent capstone. The course is not affiliated with the Python Institute.
+
+→ [Take the course](https://menokoog.github.io/classhuman-outpost9/)
+
+---
+
 ## Open-source agentic work
  
 ### LINKFALL: offline multi-agent system
